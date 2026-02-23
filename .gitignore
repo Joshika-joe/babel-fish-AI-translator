@@ -1,0 +1,14 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Audio files (generated)
+*.mp3
+
+# System files
+.DS_Store
+Thumbs.db
